@@ -1,0 +1,149 @@
+
+.box-input{
+    height:100px;
+    width:100px;
+    border-radius:20px;
+    cursor:pointer;
+}
+h1{
+    color: white;
+}
+.container{
+    display:grid;
+    place-items:center;
+    grid-template-columns: repeat(4, 100px); 
+}
+#display{
+    height:100px;
+    width:400px;
+    border-radius:20px;
+    text-align:right;
+    font-size:50px;
+}
+body{
+    place-items:center;
+    background-color:#1E1E1E;
+}
+
+#seven{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#six{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#five{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#four{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#three{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#two{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#one{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#zero{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#eight{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#nine{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#dot{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#clr{
+    background-color:#2B3C47;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+
+
+#ac{
+    background-color:#638194;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#b{
+    background-color:#638194;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#p{
+    background-color:#638194;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#d{
+    background-color:#638194;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#m{
+    background-color:#638194;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#s{
+    background-color:#638194;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#a{
+    background-color:#638194;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
+#eq{
+    background-color:orange;
+    color:white;
+    font-weight:bold;
+    font-size:34px;
+}
